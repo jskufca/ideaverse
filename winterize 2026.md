@@ -1,10 +1,10 @@
-- [ ] Get dock out of water
-- [ ] Remove lake water temperature sensors
+- [x] Get dock out of water ✅ 2026-11-27
+- [x] Remove lake water temperature sensors ✅ 2026-11-27
 - [x] Unhook boathouse pump ✅ 2026-10-18
-- [ ] Get boats out of water
+- [x] Get boats out of water ✅ 2026-11-27
 - [ ] Pre-test snow blower
 - [ ] Drain gas from lawn mower
-- [ ] Store chairs
+- [x] Store chairs ✅ 2026-11-27
 - [x] Take fiberglass whips off dock ✅ 2026-10-18
 - [ ] Store paddles and oars in basement
-- [ ] Move sailboat sails to basement
+- [x] Move sailboat sails to basement ✅ 2026-11-27
